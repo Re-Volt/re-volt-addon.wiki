@@ -30,6 +30,9 @@ This will only affect the exported object, the mesh itself will not be
 triangulated.  
 Deselecting this might result in broken exports.
 
+##### User Number for Textures
+Usually, the add-on uses the assigned texture file to determine the texture number of a polygon. If this option is checked, the texture number can be set in the edit panel instead.
+
 ### Light and Shadow
 
 #### Shade Object
