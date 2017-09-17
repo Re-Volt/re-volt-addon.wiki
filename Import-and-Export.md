@@ -15,6 +15,8 @@ settings.
 
 If your model is white in-game, you didn't assign any texture to it. Load a bmp onto your model in the U/V Image Editor and make sure all faces are assigned to it. _Alternatively_, select the _Use Number for Textures_ setting in the export settings.
 
+The add-on does not (yet) export object scale. Make sure you applied the scale and rotation of the objects containing your 3D models. Do so with `CTRL` `A` and then select _Rotation & Scale_. Ensure by taking a look in the _Object_ tab of the Object Properties panel. Scale should be (1, 1, 1) and rotation should be (0, 0, 0)
+
 ## UV Map
 ### Export
 The UV map of the mesh can be found on the default UV layer (UVMap).
