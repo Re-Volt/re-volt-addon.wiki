@@ -12,6 +12,7 @@ quads and tris.
 ### Export
 N-gons will be triangulate by default. This can be disabled in the export
 settings.
+
 If your model is white in-game, you didn't assign any texture to it. Load a bmp onto your model in the U/V Image Editor and make sure all faces are assigned to it. _Alternatively_, select the _Use Number for Textures_ setting in the export settings.
 
 ## UV Map
